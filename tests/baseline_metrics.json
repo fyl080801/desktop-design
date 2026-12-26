@@ -1,0 +1,252 @@
+{
+  "bed": [330.0, 320.0, 325.0],
+  "parts": {
+    "desk_panel": {
+      "bbox_size": [600.0, 1000.0, 25.0],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 14979082.38,
+      "qty_stand": null,
+      "qty_tier3_c": null,
+      "printable": false,
+      "print_group": "ref",
+      "description": "600x1000 rounded desktop reference panel"
+    },
+    "ds_frame_mid": {
+      "bbox_size": [290.0, 269.41, 29.4],
+      "bbox_min": [-145.0, -10.5, 0.0],
+      "volume_mm3": 1083571.90,
+      "qty_stand": 4,
+      "qty_tier3_c": 4,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Middle side frame with X-brace and hatched crossbars"
+    },
+    "ds_frame_outer": {
+      "bbox_size": [290.0, 269.41, 29.4],
+      "bbox_min": [-145.0, -10.5, 0.0],
+      "volume_mm3": 592922.58,
+      "qty_stand": 8,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Outer side frame with upper hatched crossbar only"
+    },
+    "ds_board": {
+      "bbox_size": [229.4, 290.0, 28.91],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 566070.23,
+      "qty_stand": 6,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Shelf board (bolt-joint symmetric half, deck 4.655)"
+    },
+    "ds_bracket_full": {
+      "bbox_size": [49.74, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 15971.73,
+      "qty_stand": 5,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Full-peg shelf bracket (+1 hand, with screw hole & M5 nut slot)"
+    },
+    "ds_bracket_full_m": {
+      "bbox_size": [49.74, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 15971.73,
+      "qty_stand": 5,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Full-peg shelf bracket (-1 hand, with screw hole & M5 nut slot)"
+    },
+    "ds_bracket_full_seam": {
+      "bbox_size": [49.74, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 16377.51,
+      "qty_stand": 4,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Full-peg shelf bracket (+1 hand, seam no screw)"
+    },
+    "ds_bracket_full_seam_m": {
+      "bbox_size": [49.74, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 16377.51,
+      "qty_stand": 4,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Full-peg shelf bracket (-1 hand, seam no screw)"
+    },
+    "ds_mid_r": {
+      "bbox_size": [49.44, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 12124.93,
+      "qty_stand": 2,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Half-peg mid bracket (+1 hand, with screw hole & M5 nut slot)"
+    },
+    "ds_mid_l": {
+      "bbox_size": [49.44, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 12124.93,
+      "qty_stand": 2,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Half-peg mid bracket (-1 hand, with screw hole & M5 nut slot)"
+    },
+    "ds_mid_r_seam": {
+      "bbox_size": [49.44, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 12530.71,
+      "qty_stand": 2,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Half-peg mid bracket (+1 hand, seam no screw)"
+    },
+    "ds_mid_l_seam": {
+      "bbox_size": [49.44, 39.005, 19.65],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 12530.71,
+      "qty_stand": 2,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Half-peg mid bracket (-1 hand, seam no screw)"
+    },
+    "ds_tie_beam": {
+      "bbox_size": [229.4, 21.6, 28.91],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 85640.73,
+      "qty_stand": 1,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Independent L-section transverse tie beam"
+    },
+    "ds_brace_v2": {
+      "bbox_size": [229.4, 246.125, 12.0],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 159141.43,
+      "qty_stand": 1,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "X cross-brace v2 (M5 bolted, #5->#1, front lightened pocket)"
+    },
+    "ds_base": {
+      "bbox_size": [290.0, 29.4, 19.6],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 95742.93,
+      "qty_stand": 2,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Longitudinal frame base with bottom lightening pockets"
+    },
+    "ds_base_x": {
+      "bbox_size": [288.8, 34.3, 19.6],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 98018.60,
+      "qty_stand": 2,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Transverse bay base with blind end pin holes & pockets"
+    },
+    "ds_base_seam": {
+      "bbox_size": [68.6, 29.4, 19.6],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 34063.58,
+      "qty_stand": 2,
+      "qty_tier3_c": 0,
+      "printable": true,
+      "print_group": "desk_stand",
+      "description": "Seam connector base for adjacent front/rear posts"
+    },
+    "ds_t3_beam_end_l": {
+      "bbox_size": [154.4, 89.64, 21.6],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 114588.33,
+      "qty_stand": 0,
+      "qty_tier3_c": 4,
+      "printable": true,
+      "print_group": "tier3_c",
+      "description": "Tier 3 Plan C truss beam left end segment"
+    },
+    "ds_t3_beam_end_r": {
+      "bbox_size": [154.4, 89.64, 21.6],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 114588.33,
+      "qty_stand": 0,
+      "qty_tier3_c": 4,
+      "printable": true,
+      "print_group": "tier3_c",
+      "description": "Tier 3 Plan C truss beam right end segment"
+    },
+    "ds_t3_beam_mid": {
+      "bbox_size": [319.0, 52.0, 21.6],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 235665.90,
+      "qty_stand": 0,
+      "qty_tier3_c": 4,
+      "printable": true,
+      "print_group": "tier3_c",
+      "description": "Tier 3 Plan C truss beam Warren center segment"
+    },
+    "ds_t3_top_tile": {
+      "bbox_size": [244.1, 289.7, 22.0],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 562193.00,
+      "qty_stand": 0,
+      "qty_tier3_c": 4,
+      "printable": true,
+      "print_group": "tier3_c",
+      "description": "Tier 3 Plan C flush top tile with hanging rib grid"
+    },
+    "ds_t3_mid_cap": {
+      "bbox_size": [24.0, 24.0, 13.5],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "volume_mm3": 3151.81,
+      "qty_stand": 0,
+      "qty_tier3_c": 4,
+      "printable": true,
+      "print_group": "tier3_c",
+      "description": "Tier 3 Plan C blind cap plug for exposed mid-column sockets"
+    }
+  },
+  "assemblies": {
+    "ds_t3_beam": {
+      "bbox_size": [548.2, 21.6, 89.64],
+      "bbox_min": [-29.4, 0.0, -95.64],
+      "bodies": 3
+    },
+    "desk_stand": {
+      "bbox_size": [548.2, 580.0, 537.47],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "bodies": 52
+    },
+    "desk_stand_on_desk": {
+      "bbox_size": [1000.0, 600.0, 570.47],
+      "bbox_min": [0.0, -10.0, -33.0],
+      "bodies": 53
+    },
+    "desk_stand_tier3_c": {
+      "bbox_size": [548.2, 580.0, 796.38],
+      "bbox_min": [0.0, 0.0, 0.0],
+      "bodies": 76
+    },
+    "desk_stand_tier3_c_on_desk": {
+      "bbox_size": [1000.0, 600.0, 829.38],
+      "bbox_min": [0.0, -10.0, -33.0],
+      "bodies": 77
+    }
+  }
+}
